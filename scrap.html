@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شراء سكراب الكويت | نشتري الحديد والنحاس والالمنيوم 65954080</title>
+    
+ <meta name="keywords" content="شراء سكراب، شراء سكراب الكويت، نشتري الحديد والسكراب، رقم شراي سكراب، سكراب المنيوم ونحاس، شراء حديد سكراب، سكراب اجهزة كهربائية، شراء نحاس مستعمل، شراء مخلفات بناء، سكراب امغرة، سكراب الشويخ، شراء بطاريات قديمة، نشتري المنيوم مطابخ سكراب">
+
+ <meta name="description" content="شراي سكراب متخصص نشتري الحديد، النحاس، الالمنيوم، ومخلفات المصانع والورش بأفضل أسعار السوق الكويتي اليومية. نوفر سيارات نقل ورافعات، اتصل الآن 65954080 كاش فوراً.">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+    /* المتغيرات الأساسية */
+    :root { 
+        --primary: #0f172a; 
+        --accent: #f59e0b; 
+        --light: #f8fafc; 
+        --text: #334155; 
+        --success: #25d366; 
+    }
+
+    /* 1. حل شامل لجميع الصور: يضمن عدم التمدد أو الخروج عن الإطار */
+    img { 
+        max-width: 100%; 
+        height: auto; 
+        display: block; /* يزيل الفراغ الصغير أسفل الصور */
+    }
+
+    body { 
+        font-family: 'Segoe UI', Tahoma, sans-serif; 
+        margin: 0; 
+        background: var(--light); 
+        color: var(--text); 
+        line-height: 1.8; 
+    }
+    
+    /* الهيدر */
+    header { 
+        background: var(--primary); 
+        color: white; 
+        padding: 15px 5%; 
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center; 
+        position: sticky; 
+        top: 0; 
+        z-index: 1000; 
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+    }
+    .logo { font-size: 22px; font-weight: bold; color: var(--accent); }
+    
+    .nav-menu { 
+        display: none; 
+        position: absolute; 
+        top: 60px; 
+        right: 0; 
+        background: var(--primary); 
+        width: 100%; 
+        flex-direction: column; 
+        text-align: center; 
+    }
+    .nav-menu.active { display: flex; }
+    .nav-menu a { 
+        color: white; 
+        padding: 15px; 
+        text-decoration: none; 
+        border-bottom: 1px solid #1e293b; 
+        font-size: 15px; 
+    }
+    .menu-btn { font-size: 25px; cursor: pointer; }
+
+    /* 2. تحسين الهيرو: يضمن بقاء مركز الصورة واضحاً على الموبايل */
+    .hero { 
+        background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('scrap-metal.jpg'); 
+        background-size: cover; 
+        background-position: center center; 
+        background-repeat: no-repeat;
+        color: white; 
+        text-align: center; 
+        padding: 120px 20px; 
+        transition: padding 0.3s ease;
+    }
+
+    .hero h1 { font-size: 2.5rem; margin-bottom: 20px; color: var(--accent); }
+    .hero p { font-size: 1.2rem; max-width: 800px; margin: 0 auto 30px; }
+
+    section { padding: 60px 10%; }
+    .content-box { 
+        background: white; 
+        padding: 40px; 
+        border-radius: 20px; 
+        box-shadow: 0 5px 20px rgba(0,0,0,0.05); 
+        margin-bottom: 30px; 
+    }
+    h2 { 
+        color: var(--primary); 
+        border-right: 5px solid var(--accent); 
+        padding-right: 15px; 
+        margin-bottom: 20px; 
+    }
+    
+    /* أزرار الاتصال */
+    .img-call-btn { 
+        background: #333; 
+        color: white; 
+        display: flex; 
+        align-items: center; 
+        justify-content: center; 
+        padding: 12px; 
+        border-radius: 8px; 
+        text-decoration: none; 
+        margin: 20px 0; 
+        font-weight: bold; 
+        gap: 15px; 
+        font-size: 1.1rem; 
+    }
+    .green-circle { 
+        background: var(--success); 
+        width: 35px; 
+        height: 35px; 
+        border-radius: 50%; 
+        display: flex; 
+        align-items: center; 
+        justify-content: center; 
+        color: white; 
+    }
+
+    /* الكروت والخدمات */
+    .services-grid { 
+        display: grid; 
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+        gap: 20px; 
+        margin-top: 30px; 
+    }
+    .card { 
+        background: white; 
+        border-radius: 15px; 
+        overflow: hidden; 
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+        text-decoration: none; 
+        color: inherit; 
+        transition: 0.3s; 
+        border: 1px solid #e2e8f0; 
+        display: flex;
+        flex-direction: column;
+    }
+    .card:hover { transform: translateY(-10px); border-color: var(--accent); }
+
+    /* 3. تعديل صور الخدمات: توازن بين الجمال وظهور الصورة كاملة */
+    .card img { 
+        width: 100%; 
+        height: 200px; 
+        object-fit: contain; /* يضمن ظهور كامل محتوى الصورة للأجهزة والأثاث */
+        background-color: #f8fafc; /* خلفية ناعمة لتناسب الـ Light mode */
+        padding: 10px; /* مساحة صغيرة لتنفس الصورة */
+    }
+    
+    .card h3 { 
+        padding: 15px; 
+        text-align: center; 
+        margin: 0; 
+        background: var(--primary); 
+        color: white; 
+    }
+    
+    /* شبكة المناطق */
+    .areas-grid { 
+        display: grid; 
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+        gap: 20px; 
+    }
+    .gov-list { list-style: none; padding: 0; }
+    .gov-list li { padding: 5px 0; border-bottom: 1px solid #f1f5f9; font-size: 0.9rem; }
+    .gov-list li::before { content: "• "; color: var(--accent); font-weight: bold; }
+
+    /* الفوتر */
+    footer { background: var(--primary); color: #cbd5e1; padding: 60px 10% 100px; }
+    .footer-grid { 
+        display: grid; 
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+        gap: 40px; 
+        text-align: right; 
+    }
+    .footer-col h4 { 
+        color: white; 
+        margin-bottom: 20px; 
+        font-size: 1.2rem; 
+        border-bottom: 2px solid var(--accent); 
+        display: inline-block; 
+    }
+    .footer-col ul { list-style: none; padding: 0; }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col a { color: #cbd5e1; text-decoration: none; }
+    
+    /* الأزرار العائمة */
+    .f-btn { 
+        position: fixed; 
+        bottom: 20px; 
+        width: 55px; 
+        height: 55px; 
+        border-radius: 50%; 
+        display: flex; 
+        align-items: center; 
+        justify-content: center; 
+        color: white; 
+        font-size: 28px; 
+        text-decoration: none; 
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3); 
+        z-index: 9999; 
+    }
+    .f-whatsapp { left: 20px; background: #25d366; }
+    .f-call { right: 20px; background: #25d366; }
+
+    /* 4. تعديلات الموبايل النهائية لضمان تناسق الصور */
+    @media (max-width: 768px) {
+        .hero { 
+            padding: 80px 15px; 
+            background-attachment: scroll; /* أفضل للموبايل لمنع مشاكل العرض في المتصفحات */
+        }
+        .hero h1 { font-size: 1.8rem; }
+        .hero p { font-size: 1.1rem; }
+        
+        .content-box { padding: 25px 15px; }
+        section { padding: 30px 5%; }
+        .menu-btn { display: block; }
+
+        /* تعديل ارتفاع صور الكروت في الموبايل لتقليل المساحات البيضاء */
+        .card img { height: 160px; }
+    }
+
+    /* وضع سطح المكتب */
+    @media (min-width: 768px) { 
+        .menu-btn { display: none; } 
+        .nav-menu { 
+            display: flex; 
+            position: static; 
+            flex-direction: row; 
+            width: auto; 
+            background: none; 
+        } 
+        .nav-menu a { border: none; padding: 0 15px; } 
+    }
+</style>
+
+
+</head>
+<body>
+
+<header>
+    <div class="logo">سكراب وأثاث الكويت 65954080</div>
+    <div class="menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+    <nav class="nav-menu" id="navMenu">
+        <a href="index.html">الرئيسية</a>
+        <a href="furniture.html">شراء أثاث</a>
+        <a href="ac.html">مكيفات</a>
+        <a href="appliances.html">أجهزة كهربائية</a>
+        <a href="moving.html">نقل عفش</a>
+        <a href="scrap.html" style="color: var(--accent);">سكراب</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>شراء سكراب الكويت 65954080</h1>
+    <p>نشتري الحديد والنحاس والالمنيوم ومخلفات المصانع بأفضل أسعار السوق</p>
+<div style="margin-top: 15px; text-align: center;">
+    <a href="tel:65954080" class="hero-btn" style="background: #d1a017; color: white; padding: 8px 18px; border-radius: 25px; text-decoration: none; font-weight: bold; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 8px; box-shadow: none;">
+        <i class="fas fa-phone-alt" style="background: white; color: #d1a017; width: 25px; height: 25px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem;"></i>
+        اتصل بنا الآن 65954080
+    </a>
+</div>
+</section>
+
+<section>
+    <div class="content-box">
+        <h2>رقم شراي سكراب متخصص في جميع مناطق الكويت</h2>
+        <p>نحن شركة شراء سكراب الكويت الرائدة، حيث نشتري الحديد والسكراب وسكراب المنيوم ونحاس بأفضل الأسعار اليومية. إذا كان لديك مخلفات بناء، أجهزة قديمة، أو سيارات سكراب، فنحن نقوم بشرائها فوراً. نوفر لك رقم شراي سكراب 65954080 متاح لاستقبال طلباتكم ونقل السكراب من موقعكم بسياراتنا الكبيرة.</p>
+        <p>نحن نشتري سكراب الكويت من الشركات والورش والمنازل. نشتري الحديد والسكراب ونقوم بوزنه بدقة أمام العميل لضمان الشفافية. كما نشتري سكراب المنيوم ونحاس والبطاريات القديمة وكابلات الكهرباء. خدماتنا تغطي جميع المناطق الصناعية والسكنية في الكويت. اتصل بنا للحصول على أعلى تثمين لسكرابك.</p>
+        <p>نشتري أيضاً سكراب اجهزة كهربائية قديمة وسكراب مكيفات وسكراب المطابخ والشبابيك. نحن نضمن لك عملية شراء سريعة ودفعاً نقدياً فورياً. رقم شراي سكراب 65954080 هو طريقك للتخلص من السكراب بأفضل عائد مادي.</p>
+
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+        <h2>خدمتنا تشمل جميع مناطق الكويت</h2>
+        <p>لا نتوقف عند منطقة معينة، بل نغطي كل المحافظات والمدن لتقديم خدمة شراء السكراب والحديد بالكويت بسهولة وسرعة.</p>
+    </div>
+
+    <a href="tel:65954080" class="img-call-btn">
+        <div class="green-circle"><i class="fas fa-phone-alt"></i></div>
+        <span>اتصل الآن لبيع السكراب: 65954080</span>
+    </a>
+<div class="content-box">
+        <h2>نشتري السكراب والحديد في جميع مناطق الكويت 24 ساعة</h2>
+        <div class="areas-grid">
+            <div class="gov-box">
+                <h3><i class="fas fa-recycle"></i> محافظة حولي</h3>
+                <ul class="gov-list">
+                    <li>شراء سكراب حولي</li>
+                    <li>شراء سكراب السالمية</li>
+                    <li>شراء سكراب سلوى</li>
+                    <li>شراء سكراب مشرف</li>
+                    <li>شراء سكراب بيان</li>
+                    <li>شراء سكراب الشعب البحري</li>
+                    <li>شراء سكراب الرميثية</li>
+                </ul>
+            </div>
+
+            <div class="gov-box">
+                <h3><i class="fas fa-recycle"></i> محافظة العاصمة</h3>
+                <ul class="gov-list">
+                    <li>شراء سكراب الشويخ</li>
+                    <li>شراء سكراب الري</li>
+                    <li>شراء سكراب كيفان</li>
+                    <li>شراء سكراب الدسمة</li>
+                    <li>شراء سكراب القادسية</li>
+                    <li>شراء سكراب قرطبة</li>
+                    <li>شراء سكراب الروضة</li>
+                    <li>شراء سكراب بنيد القار</li>
+                </ul>
+            </div>
+
+            <div class="gov-box">
+                <h3><i class="fas fa-recycle"></i> محافظة الفروانية</h3>
+                <ul class="gov-list">
+                    <li>شراء سكراب الفروانية</li>
+                    <li>شراء سكراب خيطان</li>
+                    <li>شراء سكراب جليب الشيوخ</li>
+                    <li>شراء سكراب الرحاب</li>
+                    <li>شراء سكراب العارضية</li>
+                    <li>شراء سكراب الفردوس</li>
+                    <li>شراء سكراب الاندلس</li>
+                </ul>
+            </div>
+        </div>
+
+        <a href="tel:65954080" class="img-call-btn">
+            <div class="green-circle"><i class="fas fa-phone-alt"></i></div>
+            <span>نصلك للمعاينة والوزن فوراً: 65954080</span>
+        </a>
+
+        <div class="areas-grid">
+            <div class="gov-box">
+                <h3><i class="fas fa-recycle"></i> محافظة الأحمدي</h3>
+                <ul class="gov-list">
+                    <li>شراء سكراب الأحمدي</li>
+                    <li>شراء سكراب الفحيحيل</li>
+                    <li>شراء سكراب المنقف</li>
+                    <li>شراء سكراب العقيلة</li>
+                    <li>شراء سكراب المهبولة</li>
+                    <li>شراء سكراب الفنطاس</li>
+                    <li>شراء سكراب صباح السالم</li>
+                </ul>
+            </div>
+
+            <div class="gov-box">
+                <h3><i class="fas fa-recycle"></i> محافظة مبارك الكبير</h3>
+                <ul class="gov-list">
+                    <li>شراء سكراب القرين</li>
+                    <li>شراء سكراب القصور</li>
+                    <li>شراء سكراب المسيلة</li>
+                    <li>شراء سكراب العدان</li>
+                    <li>شراء سكراب أبو فطيرة</li>
+                    <li>شراء سكراب الفنيطيس</li>
+                </ul>
+            </div>
+
+            <div class="gov-box">
+                <h3><i class="fas fa-recycle"></i> محافظة الجهراء</h3>
+                <ul class="gov-list">
+                    <li>شراء سكراب الجهراء</li>
+                    <li>شراء سكراب الصليبية</li>
+                    <li>شراء سكراب أمغرة</li>
+                    <li>شراء سكراب تيماء</li>
+                    <li>شراء سكراب النسيم</li>
+                    <li>شراء سكراب العيون</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-box">
+        <h2>لماذا تختارنا لبيع السكراب والحديد؟</h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--accent);"></i> تثمين عادل حسب أسعار البورصة اليومية.</li>
+            <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--accent);"></i> توفير سيارات نقل كبيرة ورافعات للكميات الضخمة.</li>
+            <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--accent);"></i> شراء سكراب النحاس والالمنيوم والبطاريات بأعلى سعر.</li>
+            <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--accent);"></i> دفع كاش فوري عند الاستلام والوزن.</li>
+        </ul>
+    </div>
+
+    <a href="tel:65954080" class="img-call-btn">
+        <div class="green-circle"><i class="fas fa-weight-hanging"></i></div>
+        <span>نصلك للمعاينة والوزن فوراً - اتصل الآن 65954080</span>
+    </a>
+
+    <div class="content-box">
+        <h2>أسئلة شائعة حول شراء السكراب</h2>
+        <div class="faq-item">
+            <h4>ما هي أنواع السكراب التي تشترونها؟</h4>
+            <p>نشتري جميع أنواع السكراب: حديد، نحاس، المنيوم، بطاريات، كابلات كهربائية، وسكراب اجهزة كهربائية ومخلفات مصانع.</p>
+        </div>
+        <div class="faq-item">
+            <h4>هل توفرون سيارات لنقل السكراب؟</h4>
+            <p>نعم، نوفر سيارات نقل كبيرة ورافعات لتحميل السكراب والحديد من موقعك مهما كانت الكمية.</p>
+        </div>
+        <div class="faq-item">
+            <h4>كيف يتم تحديد سعر السكراب؟</h4>
+            <p>يتم تحديد السعر بناءً على وزن السكراب ونوعه وحسب أسعار البورصة اليومية لضمان حق العميل.</p>
+        </div>
+    </div>
+</section>
+<style>
+    /* تنسيقات الفوتر المطور */
+    footer {
+        background: #0f172a;
+        color: #cbd5e1;
+        padding: 80px 10% 120px; /* مساحة كبيرة للراحة البصرية */
+        border-top: 5px solid var(--accent);
+    }
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 50px;
+        text-align: right;
+    }
+    .footer-col h4 {
+        color: white;
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+        position: relative;
+        padding-bottom: 10px;
+        border-bottom: 2px solid var(--accent);
+        display: inline-block;
+    }
+    .footer-col p {
+        font-size: 1.1rem;
+        line-height: 2;
+    }
+    .footer-col ul {
+        list-style: none;
+        padding: 0;
+    }
+    .footer-col ul li {
+        margin-bottom: 15px;
+        font-size: 1.1rem;
+    }
+    .footer-col ul li a {
+        color: #cbd5e1;
+        text-decoration: none;
+        transition: 0.3s;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .footer-col ul li a:hover {
+        color: var(--accent);
+        padding-right: 10px;
+    }
+    .footer-contact-item {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 20px;
+        background: rgba(255,255,255,0.05);
+        padding: 15px;
+        border-radius: 10px;
+        border-right: 4px solid var(--accent);
+    }
+    .footer-contact-item i {
+        font-size: 1.5rem;
+        color: var(--accent);
+    }
+    .footer-bottom {
+        text-align: center;
+        margin-top: 60px;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        font-size: 1rem;
+    }
+</style>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>حول الشركة</h4>
+            <p>نحن الشركة الرائدة في الكويت المتخصصة في شراء الأثاث المستعمل بجميع أنواعه، فك وتركيب المكيفات، شراء السكراب، وخدمات نقل العفش الاحترافية. نغطي جميع المحافظات الست ونضمن لكم أفضل تثمين وسرعة في التنفيذ.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>روابط هامة</h4>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-chevron-left"></i> الرئيسية</a></li>
+                <li><a href="furniture.html"><i class="fas fa-chevron-left"></i> شراء أثاث مستعمل</a></li>
+                <li><a href="ac.html"><i class="fas fa-chevron-left"></i> شراء مكيفات وحدات</a></li>
+                <li><a href="moving.html"><i class="fas fa-chevron-left"></i> نقل عفش فك وتركيب</a></li>
+                <li><a href="scrap.html"><i class="fas fa-chevron-left"></i> شراء سكراب الكويت</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>خدماتنا المميزة</h4>
+            <ul>
+                <li><a href="#"><i class="fas fa-check-circle"></i> شراء غرف نوم ومطابخ</a></li>
+                <li><a href="#"><i class="fas fa-check-circle"></i> شراء ثلاجات وغسالات</a></li>
+                <li><a href="#"><i class="fas fa-check-circle"></i> نشتري الحديد والنحاس</a></li>
+                <li><a href="#"><i class="fas fa-check-circle"></i> شراء مكيفات مستعمله</a></li>
+                <li><a href="#"><i class="fas fa-check-circle"></i> نشتري أجهزة رياضية</a></li>
+                <li><a href="appliances.html"><i class="fas fa-chevron-left"></i> شراء اجهزه كهربائية مستعمله الكويت</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>تواصل مباشر</h4>
+            <div class="footer-contact-item">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                    <span style="display:block; font-size:0.9rem;">اتصل بنا 24 ساعة</span>
+                    <a href="tel:65954080" style="color:white; font-weight:bold; font-size:1.2rem; text-decoration:none;">65954080</a>
+                </div>
+            </div>
+            <div class="footer-contact-item" style="border-right-color: #25d366;">
+                <i class="fab fa-whatsapp" style="color: #25d366;"></i>
+                <div>
+                    <span style="display:block; font-size:0.9rem;">راسلنا واتساب</span>
+                    <a href="https://wa.me/96565954080" style="color:white; font-weight:bold; font-size:1.2rem; text-decoration:none;">65954080</a>
+                </div>
+            </div>
+            <p><i class="fas fa-map-marker-alt" style="color: var(--accent);"></i> نخدم جميع مناطق الكويت الست</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        &copy; 2025 شركة الكويت للأثاث ونقل العفش والسكراب. جميع الحقوق محفوظة.
+    </div>
+</footer>
+
+<a href="https://wa.me/96565954080" class="f-btn f-whatsapp"><i class="fab fa-whatsapp"></i></a>
+<a href="tel:65954080" class="f-btn f-call"><i class="fas fa-phone-alt"></i></a>
+
+<script>function toggleMenu() { document.getElementById('navMenu').classList.toggle('active'); }
+
+    // كود التحويل إلى الصفحة الرئيسية عند عمل ريفريش
+if (performance.getEntriesByType("navigation")[0].type === "reload") {
+    window.location.href = "index.html";
+}
+</script>
+</body>
+</html>
